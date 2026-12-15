@@ -16,8 +16,8 @@
 
 <br/><br/>
 
-[https://komarev.com/ghpvc/?username=hitdepani&color=2563eb&style=for-the-badge&label=PROFILE+VIEWS]
-[https://img.shields.io/github/followers/hitdepani?style=for-the-badge&color=2563eb&labelColor=0f172a]
+<img src="https://komarev.com/ghpvc/?username=hitdepani&color=2563eb&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/hitdepani?style=for-the-badge&color=2563eb&labelColor=0f172a" alt="GitHub followers" />
 
 </div>
 
